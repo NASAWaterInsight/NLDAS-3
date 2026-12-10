@@ -14,9 +14,11 @@ upon previous versions by:
 - Assimilating a variety of remote sensing data in near real-time.
 
 At this time, only the **beta** forcing data from 2001 to 2023 is
-publicly available on AWS. The model outputs for initial runs are in
-the final stage of processing, and are expected to be released
-mid-2026.
+publicly available. The model outputs for **beta** runs are in the
+final stage of processing. We expect to release **beta** data from
+Jan 2001 to at least Sep 2026 for both forcing and model outputs
+in January 2027. For more details and the latest updates on the
+release of updated **beta** datasets, see the "Discussions" tab.
 
 Given that the data is in a beta stage of development, there are
 several known issues [tracked in this document][8], and data are
